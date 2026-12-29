@@ -1,0 +1,41 @@
+feature,bin,goods,bads,default_rate,woe,points
+external_score_mean,Missing,110,12,0.0984,-0.2531,63
+external_score_mean,"[-inf, 0.384)",34974,8053,0.1872,-0.9638,46
+external_score_mean,"[0.384, 0.484)",39038,3989,0.0927,-0.1515,66
+external_score_mean,"[0.484, 0.563)",40442,2585,0.0601,0.3176,78
+external_score_mean,"[0.563, 0.644)",41351,1676,0.039,0.773,89
+external_score_mean,"[0.644, inf)",41965,1062,0.0247,1.2439,101
+employment_years,Missing,36661,2095,0.0541,0.4296,76
+employment_years,"[-inf, 1.684)",31241,4011,0.1138,-0.3798,64
+employment_years,"[1.684, 3.422)",31566,3765,0.1066,-0.3061,65
+employment_years,"[10.078, inf)",33482,1821,0.0516,0.479,77
+employment_years,"[3.422, 5.914)",32160,3138,0.0889,-0.1054,68
+employment_years,"[5.914, 10.078)",32770,2547,0.0721,0.1221,71
+bureau_debt_to_credit_ratio,Missing,28353,3226,0.1022,-0.259,66
+bureau_debt_to_credit_ratio,"[-inf, 0.106)",69298,4173,0.0568,0.3773,75
+bureau_debt_to_credit_ratio,"[0.106, 0.314)",34278,2458,0.0669,0.2026,73
+bureau_debt_to_credit_ratio,"[0.314, 0.55)",33601,3134,0.0853,-0.0603,69
+bureau_debt_to_credit_ratio,"[0.55, inf)",32350,4386,0.1194,-0.4343,63
+age_years,"[-inf, 32.011)",38166,4874,0.1132,-0.3744,70
+age_years,"[32.011, 39.466)",39048,4014,0.0932,-0.1575,70
+age_years,"[39.466, 47.138)",39653,3393,0.0788,0.0259,70
+age_years,"[47.138, 56.041)",40176,2881,0.0669,0.2026,69
+age_years,"[56.041, inf)",40837,2215,0.0514,0.4817,69
+prev_refusal_rate,Missing,10767,689,0.0601,0.3159,76
+prev_refusal_rate,"[-inf, 0.25)",147816,11457,0.0719,0.1249,72
+prev_refusal_rate,"[0.25, inf)",39297,5231,0.1175,-0.416,62
+NAME_INCOME_TYPE,Commercial associate,46306,3800,0.0758,0.0678,70
+NAME_INCOME_TYPE,Pensioner,36658,2090,0.0539,0.4319,74
+NAME_INCOME_TYPE,Rare categories,32,5,0.1351,-0.6559,63
+NAME_INCOME_TYPE,State servant,14476,906,0.0589,0.3383,73
+NAME_INCOME_TYPE,Working,100408,10576,0.0953,-0.1818,68
+NAME_EDUCATION_TYPE,Higher education,49438,2816,0.0539,0.4329,79
+NAME_EDUCATION_TYPE,Incomplete higher,6611,640,0.0883,-0.0981,68
+NAME_EDUCATION_TYPE,Lower secondary,2363,292,0.11,-0.3429,62
+NAME_EDUCATION_TYPE,Rare categories,103,1,0.0096,1.8017,107
+NAME_EDUCATION_TYPE,Secondary / secondary special,139365,13628,0.0891,-0.1074,67
+AMT_CREDIT,"[-inf, 254700.0)",39236,3048,0.0721,0.1226,72
+AMT_CREDIT,"[254700.0, 432661.5)",39765,3997,0.0913,-0.1351,68
+AMT_CREDIT,"[432661.5, 604413.0)",38752,4338,0.1007,-0.2427,66
+AMT_CREDIT,"[604413.0, 900000.0)",37147,3259,0.0807,0.0009,70
+AMT_CREDIT,"[900000.0, inf)",42980,2735,0.0598,0.3221,75

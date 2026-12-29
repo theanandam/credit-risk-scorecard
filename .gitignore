@@ -1,0 +1,17 @@
+# Kaggle rules do not allow sharing the data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+
+# Rebuilt by run.py
+models/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+kaggle.json
+.env
+.DS_Store
+Thumbs.db
+desktop.ini

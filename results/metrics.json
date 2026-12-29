@@ -1,0 +1,149 @@
+{
+  "data": {
+    "applicants": 307511,
+    "default_rate": 0.08072881945686496,
+    "train": 215257,
+    "validation": 46127,
+    "test": 46127
+  },
+  "default_rates": {
+    "age": {
+      "Under 25": 12.29,
+      "25 to 34": 10.66,
+      "35 to 44": 8.41,
+      "45 to 54": 7.05,
+      "55 to 64": 5.42,
+      "65 and over": 3.66
+    },
+    "education": {
+      "Lower secondary": 10.93,
+      "Secondary": 8.94,
+      "Some higher": 8.48,
+      "Higher education": 5.35
+    },
+    "credit_bureau_history": {
+      "on file": 7.73,
+      "none": 10.12
+    }
+  },
+  "validation": {
+    "scorecard": {
+      "roc_auc": 0.7302322286440173,
+      "gini": 0.46046445728803453,
+      "ks": 0.3507370445512679,
+      "average_precision": 0.1988012695091601,
+      "brier": 0.06973503083727302,
+      "mean_predicted_pd": 0.08058180005202129,
+      "flagged": 7065,
+      "defaults_caught": 1503,
+      "good_loans_flagged": 5562
+    },
+    "xgboost": {
+      "roc_auc": 0.7709496942956405,
+      "gini": 0.5418993885912811,
+      "ks": 0.4040665074641958,
+      "average_precision": 0.26316247399996007,
+      "brier": 0.0669025257229805,
+      "mean_predicted_pd": 0.08061319589614868,
+      "flagged": 6642,
+      "defaults_caught": 1644,
+      "good_loans_flagged": 4998
+    },
+    "xgboost_without_gender_and_marital_status": {
+      "roc_auc": 0.7707584604609554,
+      "gini": 0.5415169209219108,
+      "ks": 0.4040573946075649,
+      "average_precision": 0.2610827639912755,
+      "brier": 0.06697165966033936,
+      "mean_predicted_pd": 0.08069366961717606,
+      "flagged": 6587,
+      "defaults_caught": 1644,
+      "good_loans_flagged": 4943
+    }
+  },
+  "test": {
+    "scorecard": {
+      "roc_auc": 0.728906200347122,
+      "gini": 0.4578124006942439,
+      "ks": 0.3487195505516311,
+      "average_precision": 0.19743353875527192,
+      "brier": 0.06983194141724808,
+      "mean_predicted_pd": 0.0805067549875242,
+      "flagged": 7157,
+      "defaults_caught": 1486,
+      "good_loans_flagged": 5671
+    },
+    "xgboost": {
+      "roc_auc": 0.7758492479442498,
+      "gini": 0.5516984958884996,
+      "ks": 0.41759517324344714,
+      "average_precision": 0.2666009004578009,
+      "brier": 0.06669488549232483,
+      "mean_predicted_pd": 0.08060862869024277,
+      "flagged": 6698,
+      "defaults_caught": 1698,
+      "good_loans_flagged": 5000
+    },
+    "xgboost_without_gender_and_marital_status": {
+      "roc_auc": 0.7720137992080642,
+      "gini": 0.5440275984161285,
+      "ks": 0.4109020871874046,
+      "average_precision": 0.2613590908672774,
+      "brier": 0.06695824861526489,
+      "mean_predicted_pd": 0.08066928386688232,
+      "flagged": 6659,
+      "defaults_caught": 1685,
+      "good_loans_flagged": 4974
+    }
+  },
+  "score": {
+    "min": 501,
+    "median": 568.0,
+    "max": 649,
+    "psi_train_to_test": 0.00013756556803495688
+  },
+  "two_step_policy_test": {
+    "share_sent_to_xgboost": 0.513907256053938,
+    "share_auto_approved": 0.482710776768487,
+    "share_auto_declined": 0.003381967177574956,
+    "approval_rate": 0.6915472499837405
+  },
+  "scorecard_coefficients": {
+    "external_score_mean": -0.8655,
+    "employment_years": -0.5134,
+    "bureau_debt_to_credit_ratio": -0.529,
+    "age_years": 0.0525,
+    "prev_refusal_rate": -0.6493,
+    "NAME_INCOME_TYPE": -0.3409,
+    "NAME_EDUCATION_TYPE": -0.7257,
+    "AMT_CREDIT": -0.536
+  },
+  "information_value": {
+    "external_score_mean": 0.5736,
+    "employment_years": 0.1081,
+    "bureau_debt_to_credit_ratio": 0.0982,
+    "age_years": 0.0838,
+    "prev_refusal_rate": 0.0582,
+    "NAME_INCOME_TYPE": 0.0547,
+    "NAME_EDUCATION_TYPE": 0.0494,
+    "AMT_CREDIT": 0.039
+  },
+  "shap_max_reconstruction_error": 7.62939453125e-06,
+  "example_applicant": {
+    "id": 137170,
+    "xgboost_pd": 0.23928089439868927,
+    "scorecard_pd": 0.13762873641263754,
+    "score": 541,
+    "defaulted": 0,
+    "top_effects": {
+      "external_score_mean": 0.6370000243186951,
+      "NAME_EDUCATION_TYPE": -0.18299999833106995,
+      "prev_max_instalments": 0.16500000655651093,
+      "prev_avg_instalments": 0.16300000250339508,
+      "credit_to_goods_ratio": 0.1550000011920929,
+      "AMT_GOODS_PRICE": 0.11299999803304672,
+      "CODE_GENDER": 0.1120000034570694,
+      "FLAG_DOCUMENT_3": -0.10499999672174454
+    }
+  }
+}
